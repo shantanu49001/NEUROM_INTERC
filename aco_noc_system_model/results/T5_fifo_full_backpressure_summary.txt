@@ -1,0 +1,43 @@
+ACO Neuromorphic Mesh NoC — System-level simulation summary
+===========================================================
+
+Configuration
+mesh=3x3, FIFO depth=1, cycles=220, pattern=hotspot, seed=55
+alpha=1.0000, beta=1.0000, VTH=1, injection_per_mille=900
+evaporation_period=20, decay_fraction=0.1500, deposit=0.0800, tau_max=1.0000
+
+Spike accounting (at end of simulation)
+generated/fired : 1773
+injected        : 122 (accepted into a source FIFO)
+delivered       : 106 (reached destination and left its FIFO)
+waiting         : 16 (still stored in router FIFOs)
+dropped         : 1651 (source neuron fired but its local FIFO was full)
+conservation    : generated == delivered + waiting + dropped : PASS
+
+Performance
+average end-to-end latency : 1.009434 cycles
+maximum end-to-end latency : 2 cycles
+throughput                  : 0.481818 delivered spikes/cycle
+average directed-link utilization : 0.001894 (0..1)
+average queue wait          : 1.000000 cycles per dequeue
+maximum queue wait          : 1 cycles
+average FIFO occupancy      : 0.363737 entries per FIFO
+maximum FIFO occupancy      : 1 entries
+link transfers              : 10
+blocked transfers           : 3469
+full-buffer blocks           : 433
+collision events            : 1301
+collision-blocked requests   : 3036
+cycles with any collision   : 218
+congestion episodes         : 1
+pheromone updates            : 10
+pheromone min/max             : 0.033469 / 0.133875
+illegal route decisions     : 0
+duplicate deliveries         : 0
+invariant failure flag       : 0
+
+Delivered hop-count histogram (bucket 63 includes 63 or more hops)
+hops=0,count=105
+hops=1,count=1
+
+Parameter schedule events configured: 0
