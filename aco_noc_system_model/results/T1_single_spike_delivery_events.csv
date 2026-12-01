@@ -1,0 +1,6 @@
+cycle,event_type,router_x,router_y,input_port,spike_id,src_x,src_y,dst_x,dst_y,output_port,status,score,selected_tau,free_space,hop_count,generation_cycle
+0,INJECT,0,0,LOCAL,1,0,0,2,1,LOCAL,ACCEPTED,0,0,3,0,0
+1,REQUEST,0,0,LOCAL,1,0,0,2,1,N,TRANSFERRED,1.200000,0.200000,4,0,0
+2,REQUEST,0,1,S,1,0,0,2,1,E,TRANSFERRED,1.200000,0.200000,4,1,0
+3,REQUEST,1,1,W,1,0,0,2,1,E,TRANSFERRED,1.280000,0.280000,4,2,0
+4,REQUEST,2,1,W,1,0,0,2,1,LOCAL,DELIVERED,0.000000,0.000000,0,3,0

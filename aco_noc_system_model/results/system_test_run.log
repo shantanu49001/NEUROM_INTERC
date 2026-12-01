@@ -1,0 +1,118 @@
+
+===============================================
+ ACO NoC SYSTEM-LEVEL TESTBENCH: T1-T10
+===============================================
+
+=== Simulation configuration before run ===
+mesh=4x4, FIFO depth=4, cycles=30
+traffic=single, hit probability=1000/1000, VTH=1, seed=11
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 20 cycles, decay fraction=0.150
+hotspot=(2,2), moving period=40, burst=10/40 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=0
+Outputs: results/T1_single_spike_delivery_metrics.csv, results/T1_single_spike_delivery_events.csv, results/T1_single_spike_delivery_summary.txt, results/T1_single_spike_delivery.vcd
+[PASS] T1_single_spike_delivery: ID delivered once, 3 legal hops, accounting conserved
+
+=== Simulation configuration before run ===
+mesh=4x4, FIFO depth=8, cycles=400
+traffic=uniform, hit probability=90/1000, VTH=1, seed=22
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 20 cycles, decay fraction=0.150
+hotspot=(2,2), moving period=40, burst=10/40 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=0
+Outputs: results/T2_uniform_traffic_metrics.csv, results/T2_uniform_traffic_events.csv, results/T2_uniform_traffic_summary.txt, results/T2_uniform_traffic.vcd
+[PASS] T2_uniform_traffic: generated=586 delivered=94 throughput=0.2350 spike/cycle avg_latency=8.809
+
+=== Simulation configuration before run ===
+mesh=4x4, FIFO depth=3, cycles=350
+traffic=bursty, hit probability=450/1000, VTH=1, seed=33
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 20 cycles, decay fraction=0.150
+hotspot=(2,2), moving period=40, burst=10/20 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=0
+Outputs: results/T3_hotspot_burst_congestion_metrics.csv, results/T3_hotspot_burst_congestion_events.csv, results/T3_hotspot_burst_congestion_summary.txt, results/T3_hotspot_burst_congestion.vcd
+[PASS] T3_hotspot_burst_congestion: blocked=11640 full=1610 drops=1223 congestion_episodes=1
+
+=== Simulation configuration before run ===
+mesh=5x4, FIFO depth=6, cycles=300
+traffic=moving_hotspot, hit probability=40/1000, VTH=2, seed=44
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 20 cycles, decay fraction=0.150
+hotspot=(1,1), moving period=15, burst=10/40 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=0
+Outputs: results/T4_moving_hotspot_adaptation_metrics.csv, results/T4_moving_hotspot_adaptation_events.csv, results/T4_moving_hotspot_adaptation_summary.txt, results/T4_moving_hotspot_adaptation.vcd
+[PASS] T4_moving_hotspot_adaptation: generated=128 deposits=222 delivered=57; multiple destinations/routes=yes
+
+=== Simulation configuration before run ===
+mesh=3x3, FIFO depth=1, cycles=220
+traffic=hotspot, hit probability=900/1000, VTH=1, seed=55
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 20 cycles, decay fraction=0.150
+hotspot=(2,2), moving period=40, burst=10/40 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=0
+Outputs: results/T5_fifo_full_backpressure_metrics.csv, results/T5_fifo_full_backpressure_events.csv, results/T5_fifo_full_backpressure_summary.txt, results/T5_fifo_full_backpressure.vcd
+[PASS] T5_fifo_full_backpressure: full_blocks=433 source_drops=1651 collision_holds=3036
+
+=== Simulation configuration before run ===
+mesh=3x3, FIFO depth=1, cycles=180
+traffic=bursty, hit probability=950/1000, VTH=1, seed=66
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 20 cycles, decay fraction=0.150
+hotspot=(2,2), moving period=40, burst=8/10 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=0
+Outputs: results/T6_blocked_transfer_no_deposit_metrics.csv, results/T6_blocked_transfer_no_deposit_events.csv, results/T6_blocked_transfer_no_deposit_summary.txt, results/T6_blocked_transfer_no_deposit.vcd
+[PASS] T6_blocked_transfer_no_deposit: blocked=3705 deposits=14 successful link transfers=14
+
+=== Simulation configuration before run ===
+mesh=4x4, FIFO depth=6, cycles=120
+traffic=uniform, hit probability=170/1000, VTH=1, seed=77
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 2 cycles, decay fraction=0.500
+hotspot=(2,2), moving period=40, burst=10/40 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=0
+Outputs: results/T7_pheromone_learning_and_evaporation_metrics.csv, results/T7_pheromone_learning_and_evaporation_events.csv, results/T7_pheromone_learning_and_evaporation_summary.txt, results/T7_pheromone_learning_and_evaporation.vcd
+[PASS] T7_pheromone_learning_and_evaporation: updates=380 tau_min=0.0000 tau_max=0.1600
+
+=== Simulation configuration before run ===
+mesh=4x4, FIFO depth=5, cycles=180
+traffic=uniform, hit probability=220/1000, VTH=1, seed=88
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 20 cycles, decay fraction=0.150
+hotspot=(2,2), moving period=40, burst=10/40 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=0
+Outputs: results/T8_boundary_and_legal_progress_metrics.csv, results/T8_boundary_and_legal_progress_events.csv, results/T8_boundary_and_legal_progress_summary.txt, results/T8_boundary_and_legal_progress.vcd
+[PASS] T8_boundary_and_legal_progress: illegal moves=0
+
+=== Simulation configuration before run ===
+mesh=4x4, FIFO depth=4, cycles=240
+traffic=bursty, hit probability=500/1000, VTH=1, seed=99
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 20 cycles, decay fraction=0.150
+hotspot=(3,3), moving period=40, burst=8/16 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=0
+Outputs: results/T9_conservation_and_no_duplicates_metrics.csv, results/T9_conservation_and_no_duplicates_events.csv, results/T9_conservation_and_no_duplicates_summary.txt, results/T9_conservation_and_no_duplicates.vcd
+[PASS] T9_conservation_and_no_duplicates: generated=920 delivered=64 waiting=103 dropped=753 duplicate_deliveries=0
+
+=== Simulation configuration before run ===
+mesh=3x3, FIFO depth=4, cycles=50
+traffic=uniform, hit probability=200/1000, VTH=1, seed=101
+ACO: alpha=1.000, beta=1.000; pheromone initial=0.200, deposit=0.080, max=1.000
+evaporation: every 20 cycles, decay fraction=0.150
+hotspot=(2,2), moving period=40, burst=10/40 cycles, VCD trace router=(0,0)
+arbitration=REMOVED (all conflicts hold); crowding factor=REMOVED
+clock model=global evaluate -> edge commit; schedule events=2
+Outputs: results/T10_metrics_vcd_consistency_metrics.csv, results/T10_metrics_vcd_consistency_events.csv, results/T10_metrics_vcd_consistency_summary.txt, results/T10_metrics_vcd_consistency.vcd
+[PARAM_UPDATE cycle=10] alpha=0.400 beta=1.600 vth=2
+[PARAM_UPDATE cycle=30] alpha=1.500 beta=0.500 vth=1 pattern=hotspot
+[PASS] T10_metrics_vcd_consistency: CSV rows=50 expected=50, event/counter reconciliation=PASS, parameter values in VCD=PASS
+
+SYSTEM TEST SUMMARY: 10 passed, 0 failed

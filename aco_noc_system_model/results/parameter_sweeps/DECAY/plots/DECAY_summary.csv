@@ -1,0 +1,6 @@
+case,cycle,alpha,beta,vth,injection_per_mille,hotspot_x,hotspot_y,traffic_hits,neuron_fires,generated_total,injected_total,delivered_total,waiting_total,dropped_total,link_transfers_this_cycle,link_transfers_total,link_utilization_this_cycle,blocked_this_cycle,blocked_total,full_blocked_this_cycle,collision_events_this_cycle,collision_requests_this_cycle,collision_blocked_cycles_total,avg_latency_cycles,max_latency_cycles,avg_queue_wait_cycles,max_queue_wait_cycles,avg_fifo_occupancy,max_fifo_occupancy,congested_queues,congestion_episodes,pheromone_min,pheromone_max,pheromone_updates_total
+E01,99,1.0,1.0,2,150,2,2,0,0,35,35,9,26,0,0,40,0.0,15,890,1,5,14,94,2.555556,5,1.0,1,0.168875,4,3,1,0.180784,1.0,40
+E02,99,1.0,1.0,2,150,2,2,0,0,35,35,9,26,0,0,40,0.0,15,890,1,5,14,94,2.555556,5,1.0,1,0.168875,4,3,1,0.154756,1.0,40
+E03,99,1.0,1.0,2,150,2,2,0,0,35,35,9,26,0,0,40,0.0,15,890,1,5,14,94,2.555556,5,1.0,1,0.168875,4,3,1,0.118098,1.0,40
+E04,99,1.0,1.0,2,150,2,2,0,0,35,35,7,28,0,0,36,0.0,15,890,1,5,14,94,2.0,3,1.0,1,0.1705,4,3,1,0.065536,1.0,36
+E05,99,1.0,1.0,2,150,2,2,0,0,35,35,7,28,0,0,36,0.0,15,890,1,5,14,94,2.0,3,1.0,1,0.1705,4,3,1,0.033614,1.0,36

@@ -1,0 +1,65 @@
+ACO Neuromorphic Mesh NoC — System-level simulation summary
+===========================================================
+
+Configuration
+mesh=16x16, FIFO depth=8, cycles=500, pattern=uniform, seed=123
+alpha=1.0000, beta=1.0000, VTH=3, injection_per_mille=100
+evaporation_period=20, decay_fraction=0.1500, deposit=0.0800, tau_max=1.0000
+
+Spike accounting (at end of simulation)
+generated/fired : 4223
+injected        : 3780 (accepted into a source FIFO)
+delivered       : 675 (reached destination and left its FIFO)
+waiting         : 3105 (still stored in router FIFOs)
+dropped         : 443 (source neuron fired but its local FIFO was full)
+conservation    : generated == delivered + waiting + dropped : PASS
+
+Performance
+average end-to-end latency : 15.459259 cycles
+maximum end-to-end latency : 271 cycles
+throughput                  : 1.350000 delivered spikes/cycle
+average directed-link utilization : 0.029023 (0..1)
+average queue wait          : 2.618855 cycles per dequeue
+maximum queue wait          : 407 cycles
+average FIFO occupancy      : 1.166055 entries per FIFO
+maximum FIFO occupancy      : 8 entries
+link transfers              : 13931
+blocked transfers           : 154180
+full-buffer blocks           : 9503
+collision events            : 53574
+collision-blocked requests   : 144677
+cycles with any collision   : 488
+congestion episodes         : 1
+pheromone updates            : 13931
+pheromone min/max             : 0.003440 / 1.000000
+illegal route decisions     : 0
+duplicate deliveries         : 0
+invariant failure flag       : 0
+
+Delivered hop-count histogram (bucket 63 includes 63 or more hops)
+hops=1,count=35
+hops=2,count=55
+hops=3,count=54
+hops=4,count=69
+hops=5,count=49
+hops=6,count=54
+hops=7,count=50
+hops=8,count=46
+hops=9,count=45
+hops=10,count=39
+hops=11,count=34
+hops=12,count=27
+hops=13,count=23
+hops=14,count=14
+hops=15,count=24
+hops=16,count=12
+hops=17,count=14
+hops=18,count=9
+hops=19,count=8
+hops=20,count=5
+hops=21,count=5
+hops=22,count=2
+hops=23,count=1
+hops=25,count=1
+
+Parameter schedule events configured: 0
