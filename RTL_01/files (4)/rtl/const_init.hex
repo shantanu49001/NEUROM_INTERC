@@ -1,0 +1,36 @@
+// const_init.hex : reset values of the constants memory
+// one 32-bit hex word per line, line order = register address
+// Q0.16 values: real value = decimal / 65536
+
+
+//for simulations 
+00000003  // 0x00 WIDTH            = 3          (routers wide)       NxN  -> 3x3 for now
+00000003  // 0x01 HEIGHT           = 3          (routers tall)       NxN  -> 3x3 for now
+00000001  // 0x02 VTH              = 1          (hits before a neuron fires)  N>>1 => or N/2   (N=3: 3>>1 = 1)
+00008000  // 0x03 INIT_PHEROMONE   = 32768      (Q0.16 = 0.5)   all paths start equally weighted
+
+00003333  // 0x04 PHEROMONE_DECAY  = 13107      (Q0.16 = 0.2)   //tuned based on simulation; also changed by the program at run time
+00000001  // 0x05 EVAP_PERIOD      = 1          (decay every unused tick)   your 0.1 reduction per unused tick: see the NOTE below
+00000002  // 0x06 ALPHA            = 2          (PLAIN INTEGER weight of the pheromone score, not Q0.16)   //2 or 1 =>editable during runtime simln based on conditions
+00000001  // 0x07 BETA             = 1          (PLAIN INTEGER weight of the free-space score, not Q0.16)  //1 or 2 editable during runtime simln based on conditions
+00000002  // 0x08 KAPPA            = 2          (critical deposits 2x)   fixed
+0000000A  // 0x09 WINDOW_LEN       = 10         (clocks per window)   //prev latest 10 clocks ticks   = the latest context window
+0000FAE1  // 0x0A PHERO_DEPOSIT    = 64225      (Q0.16 = 0.98)   amount added to a path each time a spike uses it; changed by the program at run time
+0000FFFF  // 0x0B PHERO_MAX        = 65535      (Q0.16 = 0.99998)   ceiling a pheromone value can reach, stops a path growing without limit
+00000000  // 0x0C TRACE_ROUTER     = 0          (router to trace)   router number whose activity is printed or dumped when tracing is on (router = y*W + x)
+00000001  // 0x0D TRACE_ENABLE     = 1          (trace on)   1 = debug trace on, 0 = off
+00000000  // 0x0E RUN_CTRL         = 0          reserved run-control bits (start / stop / drain), not used yet
+00000000  // 0x0F ROUTE_ORDER      = 0          (0 = X first, 1 = Y first)   which direction the Phase 1 mesh fixes first
+
+
+// NOTE on 0x05: EVAP_PERIOD counts whole ticks, so a value of 0.1 cannot be stored in it.
+// A reduction of 0.1 per unused tick would be 6554 (0x199A in Q0.16) and needs its own register.
+
+//todo
+
+
+//3. router decision module=> router strucure 
+//2. simplify code-->understand it 
+//1. constanta redefine.
+//4. change whole code to combinational
+//5. queue will be CAM bsed not fifo
