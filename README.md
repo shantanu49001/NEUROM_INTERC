@@ -1,1 +1,0 @@
-# NEUROM_INTERC

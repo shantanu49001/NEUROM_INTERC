@@ -1,0 +1,39 @@
+
+=== GLOBAL CONFIGURATION ===
+Mesh                 : 3 x 3
+Cycles               : 100
+Traffic              : single
+VC depth             : 4
+Local injection depth: 8
+rho                  : 0.0500
+tau min / initial / max: 0.100 / 1.000 / 5.000
+alpha (exponent)     : 1.000
+beta (selectivity)   : 0.500
+Q reward             : 10.000
+AGE_STEP             : 0.500
+HOP_LIMIT            : 64
+============================
+
+
+========== MESH RESULTS ==========
+Mesh                  : 3 x 3
+Traffic               : single
+Cycles                : 100
+Generated spikes     : 1
+Generated bulk       : 0
+Delivered spikes     : 1
+Delivery ratio       : 1.0000
+Deposits generated   : 1
+Deposits completed   : 1
+Forwarded events     : 8
+Blocked attempts     : 0
+Source backpressure  : 0
+Dropped events       : 0
+Tau updates          : 4
+Average latency      : 4.000 cycles
+Average forward hops : 4.000
+Average occupancy    : 0.000 events/router sample
+Max neighbour VC     : 0 / 4
+Max local injection  : 0 / 8
+Max router occupancy : 0 events
+==================================

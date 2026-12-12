@@ -1,0 +1,5 @@
+label,traffic,mesh_w,mesh_h,cycles,vc_depth,injection_depth,alpha,beta,rho,q,generated_spikes,generated_bulk,injected_events,delivered_spikes,delivery_ratio,deposits_generated,deposits_completed,forwarded_events,blocked_transfers,source_backpressure,dropped_events,tau_updates,avg_latency,avg_hops,throughput,avg_vc_occupancy,max_vc_occupancy,max_injection_occupancy,max_router_events
+buffer_depth,uniform,3,3,1200,2,8,1.0000,0.5000,0.0500,10.0000,471,95,566,284,0.602972,284,192,952,15480,8089,0,338,119.154930,1.774648,0.236667,30.818148,2,8,46
+buffer_depth,uniform,3,3,1200,4,8,1.0000,0.5000,0.0500,10.0000,719,101,820,489,0.680111,489,383,1838,17578,7827,0,734,61.147239,1.893661,0.407500,37.881019,4,8,56
+buffer_depth,uniform,3,3,1200,8,8,1.0000,0.5000,0.0500,10.0000,1312,120,1432,1071,0.816311,1071,910,4111,11739,7229,0,1794,28.762838,1.954248,0.892500,40.508519,8,8,71
+buffer_depth,uniform,3,3,1200,16,8,1.0000,0.5000,0.0500,10.0000,1845,114,1959,1514,0.820596,1514,1402,5882,8064,6668,0,2637,28.756935,1.875165,1.261667,42.777593,16,8,90
