@@ -1,0 +1,51 @@
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing .\formal_c_verification\harnesses\negative_vc_overflow.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol g_cfg declared at file .\include\global_config.h line 64 column 1
+Generating GOTO Program
+GOTO program creation time: 7.863s
+GOTO program processing time: 0.017s
+Starting Bounded Model Checking
+WARNING: no body for function input_vcs_enqueue
+Symex completed in: 2.185s (27 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 24 assignments)
+Generated 13 VCC(s), 1 remaining after simplification (3 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.001s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file .\formal_c_verification\harnesses\negative_vc_overflow.c line 48 column 16 function main thread 0
+----------------------------------------------------
+  accepted = 1
+
+State 2 file .\formal_c_verification\harnesses\negative_vc_overflow.c line 55 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file .\formal_c_verification\harnesses\negative_vc_overflow.c line 55 column 5 function main
+  MUTANT-CHECK: enqueue into a full VC must be rejected without overflow
+  !accepted && vc->count == 1
+
+
+** Results:
+.\formal_c_verification\harnesses\negative_vc_overflow.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 39  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 39  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.object-out-of-bounds.2]  line 40  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.2]             line 40  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.object-out-of-bounds.3]  line 41  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.3]             line 41  dereference failure: Incorrect alignment when accessing data object
+  FAILED       [main.assertion.4]             line 55  MUTANT-CHECK: enqueue into a full VC must be rejected without overflow
+  PASSED       [main.object-out-of-bounds.4]  line 55  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.5]             line 55  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 9 properties failed, 8 passed
+
+VERIFICATION FAILED

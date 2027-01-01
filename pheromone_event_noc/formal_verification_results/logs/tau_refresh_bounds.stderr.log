@@ -1,0 +1,58 @@
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing .\formal_c_verification\harnesses\tau_refresh_bounds.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol g_cfg declared at file .\include\global_config.h line 64 column 1
+Generating GOTO Program
+GOTO program creation time: 1.613s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+WARNING: no body for function tau_table_refresh
+Symex completed in: 0.010s (30 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.002s (removed 19 assignments)
+Generated 3 VCC(s), 3 remaining after simplification (11 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file .\formal_c_verification\harnesses\tau_refresh_bounds.c line 21 column 5 function main thread 0
+----------------------------------------------------
+  table = { .entry = { { { .tau = 0.000000 } } } }
+
+State 2 file .\formal_c_verification\harnesses\tau_refresh_bounds.c line 25 column 5 function main thread 0
+----------------------------------------------------
+  initial_tau = 2.200000e+0 (01000000 00000001 10011001 10011001 10011001 10011001 10011001 10011011)
+
+State 5 file .\formal_c_verification\harnesses\tau_refresh_bounds.c line 37 column 5 function main thread 0
+----------------------------------------------------
+  table.entry[2][0].tau = { .entry={ .tau=2.200000e+0, .last_cycle=0 }, .update_count=0 }
+
+State 6 file .\formal_c_verification\harnesses\tau_refresh_bounds.c line 38 column 5 function main thread 0
+----------------------------------------------------
+  table.entry[2][0].last_cycle = { .entry={ .tau=2.200000e+0, .last_cycle=0 }, .update_count=0 }
+
+State 9 file .\formal_c_verification\harnesses\tau_refresh_bounds.c line 55 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file .\formal_c_verification\harnesses\tau_refresh_bounds.c line 55 column 5 function main
+  PH-C-02: refresh records the latest cycle
+  table.entry[2][0].last_cycle == 3
+
+
+** Results:
+.\formal_c_verification\harnesses\tau_refresh_bounds.c, function main
+  NOT CHECKED  [main.assertion.1]  line 45  PH-C-02: refreshed tau remains above tau_min
+  NOT CHECKED  [main.assertion.2]  line 50  PH-C-02: refreshed tau remains below tau_max
+  FAILED       [main.assertion.3]  line 55  PH-C-02: refresh records the latest cycle
+
+** 1 of 3 properties failed, 2 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED

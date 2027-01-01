@@ -1,0 +1,26 @@
+BACKPRESSURE STRESS PLOT INTERPRETATION
+========================================
+Rows / cases: 12000
+Overall PASS: 12000/12000 (100.00%)
+Rows reporting source retained: 12000.0/12000
+Rows reporting forwarded after credit: 12000.0/12000
+Total dropped_events across rows: 0
+Rows with all legal candidate VCs full: 6000
+Selected output counts: {'EAST': 12000}
+VC depths: [1, 2, 4, 8, 16]
+Alpha values: [0.0, 0.5, 1.0, 2.0, 3.0]
+Beta values: [0.3, 0.5, 0.7, 0.9, 1.0]
+Stall cycles: [1, 4, 16]
+
+Interpretation:
+- The tested finite scenarios show source-event retention during blockage.
+- The test intentionally fills every legal candidate downstream VC in one scenario;
+  simultaneous fullness is possible, not ruled out.
+- The progress result is conditional on a credit being released after the finite stall.
+- These are finite regression simulations, not an unbounded proof for every network state.
+
+ROUTE-SELECTION COVERAGE WARNING: every row selected EAST.
+Therefore this run does not empirically demonstrate a change in selected direction
+across alpha/beta. It does test event retention after the selected route is blocked.
+Increase and diversify the RNG seeds / route-selection samples before making claims
+about alpha/beta changing the chosen direction.

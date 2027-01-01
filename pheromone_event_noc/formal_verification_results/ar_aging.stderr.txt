@@ -1,0 +1,65 @@
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol g_cfg declared at file include\global_config.h line 64 column 1
+Generating GOTO Program
+GOTO program creation time: 9.175s
+GOTO program processing time: 0.022s
+Starting Bounded Model Checking
+WARNING: no body for function config_reset_defaults
+WARNING: no body for function input_vcs_init
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_age_all
+Unwinding loop 3 iteration 1   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c line 11 column 5 function main
+WARNING: no body for function input_vcs_age_all
+Unwinding loop 3 iteration 2   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c line 11 column 5 function main
+WARNING: no body for function input_vcs_age_all
+Unwinding loop 3 iteration 3   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c line 11 column 5 function main
+WARNING: no body for function input_vcs_age_all
+Unwinding loop 3 iteration 4   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c line 11 column 5 function main
+WARNING: no body for function input_vcs_age_all
+Unwinding loop 3 iteration 5   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c line 11 column 5 function main
+WARNING: no body for function input_vcs_age_all
+Unwinding loop 3 iteration 6   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c line 11 column 5 function main
+WARNING: no body for function input_vcs_age_all
+Unwinding loop 3 iteration 7   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c line 11 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function arbiter_prepare_scores
+WARNING: no body for function input_vcs_peek
+WARNING: no body for function input_vcs_peek
+Symex completed in: 0.473s (52 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 34 assignments)
+Generated 9 VCC(s), 9 remaining after simplification (18 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.018s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c line 10 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c line 10 column 5 function main
+  bulk enqueue succeeds
+  return_value$_input_vcs_enqueue$1
+
+
+** Results:
+C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ar_aging.c, function main
+  FAILED       [main.assertion.1]                    line 10  bulk enqueue succeeds
+  FAILED       [main.assertion.2]                    line 12  fresh deposit enqueue succeeds after bulk has waited
+  FAILED       [main.assertion.3]                    line 16  aged BULK outranks fresh DEPOSIT after seven waits
+  FAILED       [main.assertion.4]                    line 16  dereference failure: Incorrect alignment when accessing data object
+  FAILED       [main.null-pointer-dereference.1]     line 16  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.1]  line 16  dereference failure: invalid pointer
+
+** 5 of 6 properties failed, 1 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED

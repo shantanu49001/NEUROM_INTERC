@@ -1,0 +1,46 @@
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\neuron_threshold_bounds.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol g_cfg declared at file include\global_config.h line 64 column 1
+Generating GOTO Program
+GOTO program creation time: 3.604s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+WARNING: no body for function neuron_init
+WARNING: no body for function neuron_on_spike
+Symex completed in: 0.004s (28 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 22 assignments)
+Generated 3 VCC(s), 1 remaining after simplification (6 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\neuron_threshold_bounds.c line 29 column 5 function main thread 0
+----------------------------------------------------
+  increment = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 4 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\neuron_threshold_bounds.c line 46 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\neuron_threshold_bounds.c line 46 column 5 function main
+  NR-C-01: neuron threshold remains above minimum
+  neuron.vth >= cfg.neuron_vth_min
+
+
+** Results:
+C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\neuron_threshold_bounds.c, function main
+  FAILED       [main.assertion.1]  line 46  NR-C-01: neuron threshold remains above minimum
+  PASSED       [main.assertion.2]  line 49  NR-C-01: neuron threshold remains below maximum
+  PASSED       [main.assertion.3]  line 52  NR-C-01: spike update records the supplied cycle
+
+** 1 of 3 properties failed, 2 passed
+
+VERIFICATION FAILED

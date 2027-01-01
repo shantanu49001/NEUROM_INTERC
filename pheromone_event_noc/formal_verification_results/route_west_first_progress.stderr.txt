@@ -1,0 +1,78 @@
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol g_cfg declared at file include\global_config.h line 64 column 1
+Generating GOTO Program
+GOTO program creation time: 10.403s
+GOTO program processing time: 0.040s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 85 column 5 function main
+Unwinding loop 3 iteration 2   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 85 column 5 function main
+Unwinding loop 3 iteration 3   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 85 column 5 function main
+Unwinding loop 3 iteration 4   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 85 column 5 function main
+WARNING: no body for function route_select_choose
+WARNING: no body for function route_neighbor_id
+Symex completed in: 4.505s (99 assignments)
+Caching time: 0.000s (removed 14 assertions)
+Slicing time: 0.001s (removed 52 assignments)
+Generated 38 VCC(s), 7 remaining after simplification (33 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.025s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 47 column 5 function main thread 0
+----------------------------------------------------
+  rx = 0 (00000000 00000000 00000000 00000000)
+
+State 2 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 48 column 5 function main thread 0
+----------------------------------------------------
+  ry = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 49 column 5 function main thread 0
+----------------------------------------------------
+  dx = 1 (00000000 00000000 00000000 00000001)
+
+State 4 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 50 column 5 function main thread 0
+----------------------------------------------------
+  dy = 0 (00000000 00000000 00000000 00000000)
+
+State 12 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 99 column 5 function main thread 0
+----------------------------------------------------
+  before = 1 (00000000 00000000 00000000 00000001)
+
+State 13 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 104 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c line 104 column 5 function main
+  RT-C-01: a non-destination router obtains a route
+  return_value$_route_select_choose$8
+
+
+** Results:
+C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\route_west_first_progress.c, function main
+  NOT CHECKED  [main.array-bounds-violated.1]  line  88  array bounds violated: array lower bound
+  NOT CHECKED  [main.array-bounds-violated.2]  line  88  array bounds violated: array upper bound
+  PASSED       [main.array-bounds-violated.3]  line  88  array bounds violated: array[] lower bound
+  PASSED       [main.array-bounds-violated.4]  line  88  array bounds violated: array[] upper bound
+  NOT CHECKED  [main.array-bounds-violated.5]  line  89  array bounds violated: array lower bound
+  NOT CHECKED  [main.array-bounds-violated.6]  line  89  array bounds violated: array upper bound
+  PASSED       [main.array-bounds-violated.7]  line  89  array bounds violated: array[] lower bound
+  PASSED       [main.array-bounds-violated.8]  line  89  array bounds violated: array[] upper bound
+  FAILED       [main.assertion.1]              line 104  RT-C-01: a non-destination router obtains a route
+  FAILED       [main.assertion.2]              line 109  RT-C-01: selected route is marked valid
+  PASSED       [main.assertion.3]              line 113  RT-C-01: selected output is a compass port
+  FAILED       [main.assertion.4]              line 119  RT-C-01: selected neighbour remains inside the mesh
+  FAILED       [main.assertion.5]              line 125  RT-C-01: actual selected minimal route reduces Manhattan distance
+  FAILED       [main.assertion.6]              line 129  RT-C-01: cached target matches actual neighbour calculation
+
+** 5 of 14 properties failed, 5 passed, 4 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED

@@ -1,0 +1,70 @@
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing .\formal_c_verification\harnesses\rt_probability.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol _HUGE declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 78 column 9
+WARNING: no definition for external symbol _Denorm_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 253 column 1
+WARNING: no definition for external symbol _Inf_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 253 column 1
+WARNING: no definition for external symbol _Nan_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 253 column 1
+WARNING: no definition for external symbol _Snan_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 253 column 1
+WARNING: no definition for external symbol _Hugeval_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 253 column 1
+WARNING: no definition for external symbol _FDenorm_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 254 column 1
+WARNING: no definition for external symbol _FInf_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 254 column 1
+WARNING: no definition for external symbol _FNan_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 254 column 1
+WARNING: no definition for external symbol _FSnan_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 254 column 1
+WARNING: no definition for external symbol _LDenorm_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 255 column 1
+WARNING: no definition for external symbol _LInf_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 255 column 1
+WARNING: no definition for external symbol _LNan_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 255 column 1
+WARNING: no definition for external symbol _LSnan_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 255 column 1
+WARNING: no definition for external symbol _Eps_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 257 column 1
+WARNING: no definition for external symbol _Rteps_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 257 column 1
+WARNING: no definition for external symbol _FEps_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 258 column 1
+WARNING: no definition for external symbol _FRteps_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 258 column 1
+WARNING: no definition for external symbol _LEps_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 259 column 1
+WARNING: no definition for external symbol _LRteps_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 259 column 1
+WARNING: no definition for external symbol _Zero_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 261 column 1
+WARNING: no definition for external symbol _Xbig_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 261 column 1
+WARNING: no definition for external symbol _FZero_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 262 column 1
+WARNING: no definition for external symbol _FXbig_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 262 column 1
+WARNING: no definition for external symbol _LZero_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 263 column 1
+WARNING: no definition for external symbol _LXbig_C declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 263 column 1
+WARNING: no definition for external symbol HUGE declared at file C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h line 984 column 13
+WARNING: no definition for external symbol g_cfg declared at file .\include\global_config.h line 64 column 1
+Generating GOTO Program
+GOTO program creation time: 9.337s
+GOTO program processing time: 0.023s
+Starting Bounded Model Checking
+WARNING: no body for function config_reset_defaults
+WARNING: no body for function route_select_choose
+Symex completed in: 3.313s (67 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 63 assignments)
+Generated 4 VCC(s), 2 remaining after simplification (4 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file .\formal_c_verification\harnesses\rt_probability.c line 15 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file .\formal_c_verification\harnesses\rt_probability.c line 15 column 5 function main
+  production route selector chooses a legal candidate
+  return_value$_route_select_choose$1
+
+
+** Results:
+.\formal_c_verification\harnesses\rt_probability.c, function main
+  PASSED       [main.assertion.1]  line 13  probabilities strictly between zero and one
+  PASSED       [main.assertion.2]  line 14  normalized probabilities sum to one and preserve tau order
+  FAILED       [main.assertion.3]  line 15  production route selector chooses a legal candidate
+  FAILED       [main.assertion.4]  line 16  selected output is in minimal candidate set
+
+** 2 of 4 properties failed, 2 passed
+
+VERIFICATION FAILED

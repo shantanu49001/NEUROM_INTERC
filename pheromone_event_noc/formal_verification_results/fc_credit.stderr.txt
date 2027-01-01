@@ -1,0 +1,61 @@
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol g_cfg declared at file include\global_config.h line 64 column 1
+Generating GOTO Program
+GOTO program creation time: 10.446s
+GOTO program processing time: 0.027s
+Starting Bounded Model Checking
+WARNING: no body for function config_reset_defaults
+WARNING: no body for function input_vcs_init
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 1   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 2   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 3   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 4   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 5   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 6   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 7   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 8   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 9   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 10   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 11   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+WARNING: no body for function input_vcs_enqueue
+WARNING: no body for function input_vcs_pop
+Unwinding loop 3 iteration 12   file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c line 10 column 5 function main
+Symex completed in: 2.535s (74 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 49 assignments)
+Generated 24 VCC(s), 0 remaining after simplification (25 assignments)
+BMC program time: 2.538s
+
+** Results:
+C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\fc_credit.c, function main
+  PASSED       [main.assertion.1]  line 14  VC occupancy never exceeds depth four
+  PASSED       [main.assertion.2]  line 15  credit invariant
+
+** 0 of 2 properties failed, 2 passed
+
+VERIFICATION SUCCESSFUL

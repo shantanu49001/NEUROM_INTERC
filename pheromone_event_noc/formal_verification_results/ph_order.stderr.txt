@@ -1,0 +1,58 @@
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ph_order.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol g_cfg declared at file include\global_config.h line 64 column 1
+Generating GOTO Program
+GOTO program creation time: 3.865s
+GOTO program processing time: 0.002s
+Starting Bounded Model Checking
+WARNING: no body for function config_reset_defaults
+WARNING: no body for function tau_table_deposit
+Symex completed in: 0.016s (27 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.002s (removed 20 assignments)
+Generated 2 VCC(s), 2 remaining after simplification (7 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ph_order.c line 6 column 21 function main thread 0
+----------------------------------------------------
+  t = { .entry = { { { .tau = 0.000000 } } } }
+
+State 2 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ph_order.c line 8 column 5 function main thread 0
+----------------------------------------------------
+  t.entry[1][2].tau = { .entry={ .tau=2.000000, .last_cycle=0 }, .update_count=0 }
+
+State 3 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ph_order.c line 9 column 5 function main thread 0
+----------------------------------------------------
+  t.entry[1][2].last_cycle = { .entry={ .tau=2.000000, .last_cycle=0 }, .update_count=0 }
+
+State 4 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ph_order.c line 11 column 5 function main thread 0
+----------------------------------------------------
+  production_order = t.entry[1][2].tau
+
+State 6 file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ph_order.c line 14 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ph_order.c line 14 column 5 function main
+  production order numeric result
+  production_order > 2.270000e+0 && production_order < 2.290000e+0
+
+
+** Results:
+C:\Users\SHANTANU\OneDrive\Desktop\IIT_H\Research_project\PHASE-11\pheromone_event_noc\formal_c_verification\harnesses\ph_order.c, function main
+  NOT CHECKED  [main.assertion.1]  line 13  evaporate-then-deposit must differ from deposit-then-evaporate
+  FAILED       [main.assertion.2]  line 14  production order numeric result
+
+** 1 of 2 properties failed, 1 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED

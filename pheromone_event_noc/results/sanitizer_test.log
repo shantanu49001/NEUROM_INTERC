@@ -1,0 +1,71 @@
+
+=== PHEROMONE NoC MODEL TESTS ===
+  PASS: default mesh is 3x3
+  PASS: default input VC depth is four slots
+  PASS: event priorities match the research document
+  PASS: alpha exponent and beta selectivity defaults are separate
+  PASS: default configuration passes validation
+  PASS: beta greater than one is rejected
+  PASS: runtime config API changes alpha safely
+  PASS: invalid runtime beta update is rejected without changing the live value
+  PASS: runtime config API changes the urgent-event traffic fraction
+  PASS: runtime config API changes the active burst rate
+  PASS: invalid event-class fractions are rejected without changing the live value
+  PASS: normal spike inserted into WEST VC
+  PASS: normal spike inserted into WEST VC
+  PASS: normal spike inserted into WEST VC
+  PASS: normal spike inserted into WEST VC
+  PASS: full VC reports no remaining credit
+  PASS: urgent events use a separate VC from normal spikes
+  PASS: VC returns the oldest queued event first
+  PASS: waiting age increments once per router cycle
+  PASS: removing an event returns one VC credit
+  PASS: router occupancy counts events across VCs
+  PASS: urgent event enters its local VC
+  PASS: bulk event enters its separate local VC
+  PASS: arbiter produces an EAST output winner
+  PASS: aging lets an old BULK event beat a fresh urgent event
+  PASS: lazy decay applies 1.0 * 0.95^2 = 0.9025
+  PASS: deposit is added after evaporation
+  PASS: last-refresh timestamp updates after deposit
+  PASS: route selector finds a legal minimal port
+  PASS: beta=1 selects only the strongest pheromone direction
+  PASS: alpha=0 samples eligible ports approximately uniformly
+  PASS: alpha=2 strongly favours the higher-pheromone path
+  PASS: west-first routing allows WEST before vertical movement
+  PASS: deposit updates intermediate router B and continues backward
+  PASS: B reinforces destination 3 via SOUTH
+  PASS: deposit completes after updating source router A
+  PASS: A reinforces destination 3 via EAST
+  PASS: both routers update and the deposit is completed once
+  PASS: two spikes raise neuron Vth from 1.00 to 1.10
+  PASS: neuron Vth decays toward its base threshold
+  PASS: mesh initializes for urgent reward comparison
+  PASS: normal reward equals Q/latency
+  PASS: urgent reward uses the configured 1.5 extension multiplier
+  PASS: mesh initializes for credit/backpressure test
+  PASS: downstream WEST VC accepts filler event
+  PASS: downstream WEST VC accepts filler event
+  PASS: downstream WEST VC accepts filler event
+  PASS: downstream WEST VC accepts filler event
+  PASS: source router stores the event before forwarding
+  PASS: full downstream VC creates one blocked transfer attempt
+  PASS: blocked event remains stored at the source router
+  PASS: blocked transfer is neither forwarded nor dropped
+  PASS: mesh initializes for runtime parameter update
+  PASS: runtime rho update is accepted at a cycle boundary
+  PASS: old rho is applied before the new rho takes effect
+  PASS: tau timestamp is advanced to the parameter-update cycle
+  PASS: new rho is used after the parameter-update cycle
+  PASS: 3x3 mesh initializes for the single-spike test
+  PASS: single traffic mode generates exactly one spike
+  PASS: single spike reaches destination router
+  PASS: destination creates one backward deposit
+  PASS: backward deposit returns through the complete path
+  PASS: each of the four forward-path routers updates its own tau entry
+  PASS: minimal 3x3 corner-to-corner route uses four forward hops
+  PASS: four forward hops and four backward deposit hops are transferred
+  PASS: single-spike route has no dropped events
+
+Checks: 66, failures: 0
+C_MODEL_TESTS: ALL PASSED

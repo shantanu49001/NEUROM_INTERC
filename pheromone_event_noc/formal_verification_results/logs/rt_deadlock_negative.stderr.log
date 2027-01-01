@@ -1,0 +1,116 @@
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing .\formal_c_verification\harnesses\rt_deadlock_negative.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 1.670s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 5 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 5 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 5 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 5 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 5 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 5 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 3 iteration 1   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 2   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 3   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 3 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 39 function main
+Unwinding loop 4 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 22 function main
+Unwinding loop 5 iteration 4   file .\formal_c_verification\harnesses\rt_deadlock_negative.c line 6 column 5 function main
+Symex completed in: 0.050s (149 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 148 assignments)
+Generated 601 VCC(s), 0 remaining after simplification (1 assignments)
+BMC program time: 0.051s
+
+** Results:
+.\formal_c_verification\harnesses\rt_deadlock_negative.c, function main
+  PASSED       [main.array-bounds-violated.1]   line 6  array bounds violated: array `e' lower bound [(signed long long int)i >= 0]
+  PASSED       [main.array-bounds-violated.2]   line 6  array bounds violated: array `e' lower bound [(_Bool)(e[(signed long long int)i][(signed long long int)k]) => (signed long long int)k >= 0]
+  PASSED       [main.array-bounds-violated.3]   line 6  array bounds violated: array `e' upper bound [(signed long long int)i < 4]
+  PASSED       [main.array-bounds-violated.4]   line 6  array bounds violated: array `e' upper bound [(_Bool)(e[(signed long long int)i][(signed long long int)k]) => (signed long long int)k < 4]
+  PASSED       [main.array-bounds-violated.5]   line 6  array bounds violated: array `e'[] lower bound [(signed long long int)k >= 0]
+  PASSED       [main.array-bounds-violated.6]   line 6  array bounds violated: array `e'[] lower bound [(_Bool)(e[(signed long long int)i][(signed long long int)k]) => (signed long long int)j >= 0]
+  PASSED       [main.array-bounds-violated.7]   line 6  array bounds violated: array `e'[] upper bound [(signed long long int)k < 4]
+  PASSED       [main.array-bounds-violated.8]   line 6  array bounds violated: array `e'[] upper bound [(_Bool)(e[(signed long long int)i][(signed long long int)k]) => (signed long long int)j < 4]
+  PASSED       [main.array-bounds-violated.9]   line 6  array bounds violated: array `e' lower bound
+  PASSED       [main.array-bounds-violated.10]  line 6  array bounds violated: array `e' upper bound
+  PASSED       [main.array-bounds-violated.11]  line 6  array bounds violated: array `e'[] lower bound
+  PASSED       [main.array-bounds-violated.12]  line 6  array bounds violated: array `e'[] upper bound
+  PASSED       [main.assertion.1]               line 7  unrestricted-turn negative control contains a dependency cycle
+
+** 0 of 13 properties failed, 13 passed
+
+VERIFICATION SUCCESSFUL
